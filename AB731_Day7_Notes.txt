@@ -1,0 +1,162 @@
+================================================================================
+YOUTUBE VIDEO RESOURCES
+YouTube Channel : PurpleSkill
+YouTube Channel URL : https://www.youtube.com/@PurpleSkill
+================================================================================
+
+================================================================================
+                        AB-731 AI TRANSFORMATION LEADER
+                              ONE-DAY MASTER CLASS
+                                MODULE 7 — DAY 7
+================================================================================
+
+MODULE TOPIC: TRANSFORM YOUR BUSINESS WITH AI
+
+
+MICROSOFT'S AI APPROACH — BECOMING FRONTIER
+--------------------------------------------
+
+Microsoft's vision: AI as a core business transformation tool, not a side project.
+
+Three levels of AI opportunity:
+  1. Individual Productivity  — Personal AI tools for every employee (Copilot Chat, M365 Copilot)
+  2. Business Process          — AI automating and improving specific workflows and processes
+  3. Business Transformation  — Rethinking entire business models using AI agents and Foundry
+
+Microsoft's "Frontier" concept:
+  • Frontier companies = those that use AI to reinvent how they work
+  • Not just "adding Copilot" — rethinking processes, roles, and customer experiences
+  • Examples: Automated finance, AI-driven HR, intelligent supply chain
+
+
+================================================================================
+COPILOT AND AGENTS — THREE OPPORTUNITY LEVELS
+================================================================================
+
+Level 1 — Productivity (Individual)
+  • Tools: Copilot Chat, M365 Copilot in Word/Excel/Outlook/Teams
+  • Value: Save time, reduce repetitive work, improve output quality
+  • Who benefits: Every employee immediately
+
+Level 2 — Process (Workflow Automation)
+  • Tools: Copilot Studio agents, Power Automate + Copilot
+  • Value: Automate end-to-end business processes
+  • Who benefits: Operations, IT, HR, Customer Service teams
+
+Level 3 — Transformation (Business Model Reinvention)
+  • Tools: Microsoft Foundry, custom AI agents, Azure AI
+  • Value: Create new products, services, and revenue models powered by AI
+  • Who benefits: Leadership, strategy teams, entire organisation
+
+Exam Tip: Know which level applies to a scenario described in a question.
+  Scenario with ONE employee using Copilot → Level 1 (Productivity)
+  Scenario with workflow automation → Level 2 (Process)
+  Scenario rethinking a business model → Level 3 (Transformation)
+
+
+================================================================================
+DRIVE TRANSFORMATION — AZURE CLOUD AND AI PLATFORMS
+================================================================================
+
+Three Azure transformation pillars for AI:
+
+  Pillar 1 — SCALE
+  • Azure provides elastic cloud infrastructure — scale up during peak, scale down at night
+  • AI workloads on GPUs require massive compute — Azure handles this on demand
+  • Global regions: Run AI close to your data (India, UK, US, EU)
+
+  Pillar 2 — SECURITY
+  • Microsoft Defender for AI — detects and blocks AI-specific threats
+  • Data encryption at rest and in transit
+  • Azure Private Link — AI services on your private network, not public internet
+  • Zero Trust security model for all AI endpoints
+
+  Pillar 3 — GOVERNANCE
+  • Azure Policy — enforce rules across all AI deployments
+  • Foundry audit logs — track every AI decision and output
+  • Cost management — set budgets and alerts for AI consumption
+  • Compliance certifications: ISO 27001, SOC 2, GDPR, India DPDP Act
+
+
+================================================================================
+GET STARTED — PHASED APPROACH TO AI ADOPTION
+================================================================================
+
+Microsoft recommends a phased, risk-managed approach:
+
+  Phase 1 — EXPLORE & LEARN (Month 1-3)
+  • Identify 2-3 high-value use cases with clear ROI
+  • Run pilots with small teams — measure time saved, error reduction
+  • Use Copilot Chat FREE with M365 — no additional cost
+  • Goal: Prove value internally, build confidence
+
+  Phase 2 — EXPAND (Month 3-9)
+  • License M365 Copilot for power users and leadership
+  • Build first custom agent in Copilot Studio (HR, IT helpdesk)
+  • Connect to business systems via Microsoft Graph
+  • Goal: Scale what worked in Phase 1
+
+  Phase 3 — SCALE & TRANSFORM (Month 9+)
+  • Deploy Foundry-powered AI agents across critical business processes
+  • Integrate AI into customer-facing products and services
+  • Establish AI governance framework and Centre of Excellence
+  • Goal: AI is embedded in how the business operates at scale
+
+
+================================================================================
+SECURE AI — THE FOUNDATION THAT CAN'T BE SKIPPED
+================================================================================
+
+Why AI security is different from traditional security:
+• AI systems can be manipulated through prompts (prompt injection)
+• AI can inadvertently expose sensitive data if not configured correctly
+• AI agents have automated access to business systems — a security breach multiplies
+
+Key AI Security threats:
+  Prompt Injection      — Malicious input that tricks the AI into revealing data or taking harmful actions
+  Data Exfiltration     — AI grounded in sensitive data surfaces that data to unauthorised users
+  Model Poisoning       — Corrupted training data causes the model to behave incorrectly
+  Jailbreaking          — Attempts to bypass AI safety filters via creative prompts
+
+Microsoft's AI Security layers:
+  Content Safety (Foundry)  — Block harmful outputs at the model level
+  Microsoft Graph Permissions — Copilot cannot access data you don't have access to
+  Azure Private Link         — Keep AI on your private network
+  Defender for AI            — Monitor for AI-specific attack patterns
+  Human Review Steps         — Build approval checkpoints into agentic workflows
+
+
+================================================================================
+STRATEGIC REFLECTION — PEOPLE & PRODUCTIVITY
+================================================================================
+
+Questions for AI transformation leaders:
+  1. Which of our business processes consume the most time for routine tasks?
+  2. Where do employees spend time that AI could free up for higher-value work?
+  3. What are the top 3 areas where AI could reduce errors or improve consistency?
+  4. What is our change management plan — who will resist and why?
+  5. How will we measure ROI from AI investments in the first 6 months?
+
+
+================================================================================
+DAY 7 SUMMARY — 6 KEY TAKEAWAYS
+================================================================================
+
+1. Microsoft's AI approach: Individual Productivity → Process → Business Transformation
+2. Three Copilot/Agent opportunity levels — know which scenario maps to which level
+3. Azure transformation pillars: Scale + Security + Governance
+4. Phased approach: Explore (pilot) → Expand (license) → Scale (transform)
+5. AI security is different — prompt injection, data exfiltration, jailbreaking are real risks
+6. Build AI security in from the start: Content Safety, Graph permissions, Defender for AI
+
+
+================================================================================
+HOMEWORK — MICROSOFT LEARN (ALL FREE)
+================================================================================
+
+1. MS Learn — Understand AI transformation strategies
+2. Practice Assessment — Official AB-731 practice test on Microsoft Learn
+
+================================================================================
+END OF MODULE 7 NOTES
+================================================================================

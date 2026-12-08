@@ -1,0 +1,248 @@
+================================================================================
+YOUTUBE VIDEO RESOURCES
+YouTube Channel : PurpleSkill
+YouTube Channel URL : https://www.youtube.com/@PurpleSkill
+================================================================================
+
+================================================================================
+                        AB-731 AI TRANSFORMATION LEADER
+                              ONE-DAY MASTER CLASS
+                                MODULE 4 — DAY 4
+================================================================================
+
+PROMPT ENGINEERING
+==================
+
+What is a Prompt?
+• A prompt = the input text or instruction you give to an AI model
+• It is the starting point of every AI interaction
+• Analogy: "A vague question gets a vague answer. A precise, contextual prompt gets a precise, valuable answer."
+
+Why Prompt Engineering Matters:
+• Quality of prompt directly affects accuracy and relevance of AI output
+• Poor prompts = irrelevant, generic, or incorrect results
+• Better prompts = faster outcomes, less rework, more business value
+
+3 Prompt Best Practices:
+  1. Be Clear & Specific   — State exactly what you want. Avoid vague or ambiguous language.
+  2. Add Context           — Tell the AI why you need this, who is involved, the business situation.
+  3. Set Format Expectations — Specify output format: bullet points, table, 3-paragraph email, 5-step plan.
+
+
+THE 4-ELEMENT PROMPT FRAMEWORK (Microsoft's Proven Formula)
+------------------------------------------------------------
+
+Formula: Goal + Context + Source + Expectations = A great Copilot prompt
+
+1. GOAL — What response do you want?
+   • Be explicit about the output — a question? summary? plan? email?
+   • Example: "Write 3 concise bullet points summarising the key financial risks in this report."
+
+2. CONTEXT — Why do you need it and who is involved?
+   • Give background: stakeholders, project, business situation
+   • Example: "I'm preparing for a board presentation on Q3 results for senior leadership."
+
+3. SOURCE — Which data or files should Copilot use?
+   • Direct Copilot to the right document, email thread, Teams chat, or dataset
+   • Example: "Use the email thread with Client X from last 30 days and the attached proposal."
+
+4. EXPECTATIONS — How should Copilot respond?
+   • Format, tone, length, style — professional or casual? short or detailed?
+   • Example: "Respond in plain English, under 200 words, as a numbered action list."
+
+
+================================================================================
+GROUNDING AND RAG
+================================================================================
+
+What is Grounding?
+• Grounding = Connecting AI responses to authoritative, real data sources
+• So answers are accurate, current, and traceable — NOT invented
+
+Ungrounded Response (BAD):
+  "The latest compliance regulation is ISO 27001:2013."
+  — Based on outdated training data
+  — Cannot cite a source
+  — May be a hallucination
+  — Could expose org to compliance risk
+
+Grounded Response (GOOD):
+  "According to your company's compliance portal, the regulation is ISO 27001:2026."
+  — Pulled from YOUR authorised data source
+  — Cites the actual document
+  — Accurate, current, and auditable
+  — Safe for regulated industries
+
+Microsoft Copilot grounding = Microsoft Graph
+  — Uses YOUR files, emails, chats, calendar, Teams data
+  — Respects your organisation's existing permission boundaries
+
+
+WHAT IS RAG — RETRIEVAL-AUGMENTED GENERATION?
+----------------------------------------------
+
+RAG = A technique that combines an LLM with a retrieval system
+      so AI answers are grounded in real, current, authoritative data
+
+How RAG Works — 3 Steps:
+
+  Step 1 — RETRIEVE
+  • User enters a prompt
+  • System searches your knowledge base (SharePoint, documents, databases)
+  • Azure AI Search with Vector Search and Semantic Ranking
+  • Retrieves the most relevant passages
+
+  Step 2 — AUGMENT
+  • Retrieved content is injected into the prompt alongside the user's question
+  • LLM now has REAL, CURRENT context — not just training data
+
+  Step 3 — GENERATE
+  • LLM answers based on retrieved facts — not guesses
+  • Response is accurate, citable, grounded in YOUR organisational data
+  • Hallucinations are significantly reduced
+
+
+================================================================================
+BUILD TRUSTWORTHY AI — 3 PILLARS
+================================================================================
+
+Trustworthy AI is NOT automatic — it must be deliberately designed.
+
+Pillar 1 — DATA QUALITY (Accuracy starts with your data)
+  • AI output quality = quality of training or grounding data
+  • Poor data → hallucinations, bias, wrong decisions
+  • Actions:
+    → Ensure data is accurate, complete, and up-to-date
+    → Remove duplicates, errors, outdated records
+    → Use diverse, representative datasets to reduce bias
+    → Curate your RAG knowledge base regularly
+
+Pillar 2 — SECURITY (Protect sensitive information)
+  • AI systems process sensitive business and personal data
+  • Actions:
+    → Authentication: Only authorised users access AI tools
+    → Data protection: Encrypt data at rest and in transit
+    → Application security: Prevent prompt injection attacks
+    → Microsoft Graph enforces M365 permission boundaries
+
+Pillar 3 — GOVERNANCE (Ensure compliance and control)
+  • AI must operate within legal, ethical, and org boundaries
+  • Actions:
+    → Define clear AI usage policies
+    → Audit logs: Track what AI did, when, and why
+    → Compliance controls: GDPR, HIPAA, India's DPDP Act
+    → Microsoft Foundry: Built-in governance for agents and models
+
+How Microsoft builds trust into AI:
+  • 6 Responsible AI Principles (Fairness, Reliability, Privacy, Inclusiveness, Transparency, Accountability)
+  • Microsoft Graph permissions — Copilot only accesses data user is authorised to see
+  • Content Safety filters in Azure AI — detects and blocks harmful or biased content
+  • Foundry Governance — audit logging, usage monitoring, agent behaviour policies
+  • Data Residency — choose which Azure region your data is stored and processed
+  • Human-in-the-Loop — critical decisions must have human review steps
+
+
+================================================================================
+BUSINESS VALUE OF MACHINE LEARNING
+================================================================================
+
+What is Machine Learning?
+• ML = AI that learns patterns from data to make predictions and decisions
+• WITHOUT being explicitly programmed for each individual task
+
+ML vs Generative AI — Complementary, Not Competing:
+
+  Machine Learning                      Generative AI
+  ─────────────────────────────         ────────────────────────────
+  Predicts, classifies, detects         Creates entirely new content
+  Trained on structured/labelled data   Trained on unstructured text/images
+  Output: score, label, decision        Output: text, summary, image, code
+  Examples: fraud, churn, demand        Examples: Copilot, GPT-4o, Phi-4
+
+Common Business Scenarios for ML:
+  • Fraud Detection
+  • Demand Forecasting
+  • Customer Churn Prediction
+  • Product Recommendations
+  • Predictive Maintenance
+  • Personalisation
+
+The Machine Learning Lifecycle (Business leader's role at every stage):
+
+  Stage 1 — Define Business Goal
+    Business: Define the problem and expected ROI
+    Technical: Frame the ML objective and success metrics
+
+  Stage 2 — Collect & Prepare Data
+    Business: Approve data sources and governance
+    Technical: Gather, clean, and label training data
+
+  Stage 3 — Train the Model
+    Business: Provide domain expertise and feedback
+    Technical: Run ML algorithms, tune hyperparameters
+
+  Stage 4 — Evaluate & Validate
+    Business: Review accuracy vs business KPIs
+    Technical: Test on unseen data, check for bias
+
+  Stage 5 — Deploy
+    Business: Approve go-live, plan change management
+    Technical: Integrate model into business systems
+
+  Stage 6 — Monitor & Improve
+    Business: Track business outcomes and ROI
+    Technical: Retrain on new data, fix model drift
+
+
+================================================================================
+KNOWLEDGE CHECK — 3 EXAM-STYLE QUESTIONS
+================================================================================
+
+Q1. What is the key benefit of grounding AI responses in authoritative data?
+  A) Makes responses more creative
+  B) Improves accuracy, compliance and trust  ✅
+  C) Reduces the need for data privacy controls
+
+  Explanation: Grounding connects responses to real, verified data so they are
+  accurate, citable, and safe for regulated environments.
+
+Q2. What is the primary purpose of RAG?
+  A) Automate workflow orchestration
+  B) Generate images from text prompts
+  C) Retrieve and use real-time data for accurate responses  ✅
+
+  Explanation: RAG retrieves relevant content from your data sources and injects
+  it into the prompt before the LLM generates a response.
+
+Q3. What do Copilot Agents in Microsoft apps do?
+  A) Customise enterprise workflows with Azure AI
+  B) Automate tasks like drafting emails and summarising meetings  ✅
+  C) Generate code for new applications
+
+  Explanation: Copilot Agents are prebuilt AI assistants in Microsoft 365 apps —
+  they automate defined tasks autonomously.
+
+
+================================================================================
+DAY 4 SUMMARY — 6 KEY TAKEAWAYS
+================================================================================
+
+1. Prompt Formula: Goal + Context + Source + Expectations = Powerful Copilot prompt
+2. Grounding connects AI to your real, authorised data — accuracy over invention
+3. RAG = Retrieve → Augment → Generate — 3 steps to grounded, trustworthy answers
+4. Trustworthy AI: Data Quality + Security + Governance — all 3 pillars required
+5. Machine Learning predicts and classifies; GenAI creates — they are complementary
+6. ML Lifecycle has 6 stages — business leaders play a key role at EVERY stage
+
+
+================================================================================
+HOMEWORK — MICROSOFT LEARN (ALL FREE)
+================================================================================
+
+1. MS Learn — Build effective generative AI solutions in your organization
+2. Practice Prompts — Use Copilot Chat FREE — try Goal+Context+Source+Expectations
+3. Practice Assessment — Official AB-731 practice test on Microsoft Learn
+
+================================================================================
+END OF MODULE 4 NOTES
+================================================================================

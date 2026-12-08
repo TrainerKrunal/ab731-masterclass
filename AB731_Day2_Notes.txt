@@ -1,0 +1,137 @@
+================================================================================
+YOUTUBE VIDEO RESOURCES
+YouTube Channel : PurpleSkill
+YouTube Channel URL : https://www.youtube.com/@PurpleSkill
+================================================================================
+
+| Seq. No. | Video Title                        | URL                           |
+|----------|------------------------------------|-------------------------------|
+| 1        | AB-731 Day 2 – Agentic AI & Models | https://www.youtube.com/@PurpleSkill |
+
+================================================================================
+                        AB-731 AI TRANSFORMATION LEADER
+                              ONE-DAY MASTER CLASS
+                                MODULE 2 — DAY 2
+================================================================================
+
+QUICK RECAP — DAY 1
+--------------------
+• AB-731 = Microsoft Certified AI Transformation Leader — Beginner, 45 min, no coding
+• AI umbrella: Vision · NLP · Speech · Decision · Info Extraction · GenAI
+• GenAI creates new content using LLMs — powers Microsoft Copilot
+
+
+================================================================================
+WHAT IS AGENTIC AI?
+================================================================================
+
+The evolution of AI:
+
+  Traditional AI        Generative AI           Agentic AI
+  ─────────────         ─────────────           ──────────
+  Classifies &          Creates new             Plans AND
+  Predicts              Content                 Takes Actions
+
+What makes Agentic AI different?
+• An AI Agent doesn't just answer a question — it plans a multi-step workflow
+  and executes it autonomously on your behalf
+• Connects to your business systems (CRM, ERP, email, databases)
+• Takes actions — not just generates text
+
+Example — Agent handling a customer complaint end-to-end:
+  Step 1: Read Email
+  Step 2: Analyse Sentiment
+  Step 3: Look Up Policy
+  Step 4: Draft Response
+  Step 5: Update CRM
+  Step 6: Send & Log
+
+Microsoft Foundry:
+• The orchestration and governance platform for Agentic AI
+• Makes agents SAFE, SCALABLE, and AUDITABLE
+• Key exam connection: Foundry = platform for building and governing AI agents
+
+
+================================================================================
+LLM vs SLM — TWO MODEL FAMILIES
+================================================================================
+
+LLM — Large Language Model ("The World-Class Generalist Professor")
+• 70B to 400B+ parameters
+• Trained on vast, diverse data
+• Handles almost ANY task
+• Cloud-only deployment
+• Higher cost and higher latency
+• Best for: complex, creative, multi-modal tasks
+
+SLM — Small Language Model ("The Brilliant Domain Specialist")
+• Under 15B parameters
+• Focused, curated training data
+• Excels at specific, defined tasks
+• Can run Cloud, On-device, or on Edge hardware
+• 10x cheaper, millisecond speed
+• Best for: high-volume tasks, privacy-sensitive scenarios, edge deployment
+
+Real-World Examples:
+
+  LLMs                        SLMs
+  --------------------------  ----------------------------------
+  GPT-4o (OpenAI/Microsoft)   Microsoft Phi-4 (14B)
+  GPT-4 Turbo                 Microsoft Phi-4-mini (on-device)
+  Llama 3.1 405B (Meta)       Meta Llama 3.2 (1B & 3B)
+
+
+WHEN TO USE WHICH — DECISION FRAMEWORK
+---------------------------------------
+
+Use LLM When:
+  • Task is complex and unpredictable
+  • Needs creativity or broad general knowledge
+  • Multimodal — text AND images
+  • General-purpose enterprise assistant
+  • Building Microsoft 365 Copilot-style workflows
+
+Use SLM When:
+  • Task is specific and high-volume
+  • Real-time speed is essential
+  • Data must stay on-device or in-country (data sovereignty)
+  • Deploying on mobile or edge hardware
+  • Budget is tight — use Microsoft Phi-4
+
+Cost example:
+  LLM API → $47,000/month
+  Fine-tuned SLM → $3,000/month
+  Saving = 85% COST REDUCTION with BETTER accuracy
+
+
+================================================================================
+DAY 2 SUMMARY — 3 KEY TAKEAWAYS
+================================================================================
+
+1. Agentic AI plans and executes multi-step workflows autonomously
+   — governed and orchestrated through Microsoft Foundry
+
+2. LLMs are broad and powerful (GPT-4o); SLMs are fast, cheap, and specialized
+   (Phi-4, Llama 3.2) — right tool for right task
+
+3. Decision: LLM for complex generalist tasks; SLM for specific, high-volume,
+   on-device, or cost-sensitive scenarios
+
+
+================================================================================
+HOMEWORK — MICROSOFT LEARN (ALL FREE)
+================================================================================
+
+1. MS Learn Module 1  — Drive business value with Microsoft Copilot solutions
+2. MS Learn Module 2  — Drive business value with AI using Microsoft Foundry Tools
+3. Practice Assessment — Free official practice test on the AB-731 exam page
+
+Next Session Preview:
+  → Business value of Generative AI Solutions
+  → GenAI Model Approaches (Prebuilt → Foundation → RAG → Fine-tune)
+  → Cost Drivers behind GenAI solutions
+  → Challenges and Opportunities
+
+================================================================================
+END OF MODULE 2 NOTES
+================================================================================

@@ -1,0 +1,142 @@
+================================================================================
+YOUTUBE VIDEO RESOURCES
+YouTube Channel : PurpleSkill
+YouTube Channel URL : https://www.youtube.com/@PurpleSkill
+================================================================================
+
+================================================================================
+                        AB-731 AI TRANSFORMATION LEADER
+                              ONE-DAY MASTER CLASS
+                                MODULE 3 — DAY 3
+================================================================================
+
+BUSINESS VALUE OF GENERATIVE AI — 3 CORE BENEFITS
+---------------------------------------------------
+
+1. Boost Productivity — Automate Repetitive Tasks
+   • Copilot accelerates content creation across teams
+   • Marketing drafts campaign briefs in Word — days → hours
+   • Average time saved: 40%
+
+2. Improve Decision Quality — Data-Driven Insights
+   • Operations uses Copilot in Excel to analyse supply chain data
+   • Identifies cost savings before quarterly reviews
+   • Decisions are 2x faster
+
+3. Strengthen Governance — Enterprise-Grade Compliance
+   • Legal teams draft contracts using ONLY authorised data via Microsoft Graph
+   • Compliant with all policies and regulations
+   • 100% — data stays secure
+
+Exam Tip: Know these 3 pillars — Productivity, Decision Quality, Governance
+
+
+================================================================================
+GENERATIVE AI MODEL APPROACHES
+================================================================================
+
+Microsoft's Rule: Start Simple → Expand to Foundry Models, RAG, or Fine-Tuning
+                  ONLY when the business case is clear
+
+Approach 1 — Prebuilt Tools
+  • When: Task is well-defined and common
+  • Examples: Azure Vision, Language, Document Intelligence, Search
+
+Approach 2 — Foundation Models
+  • When: Generative tasks — creativity, reasoning, writing
+  • Examples: GPT-4o (LLM) and Phi-4 (SLM) in Azure Foundry
+
+Approach 3 — RAG (Retrieval-Augmented Generation)
+  • When: Responses need to be grounded in YOUR own company data
+  • Example: Customer support bot using company policy documents
+
+Approach 4 — Fine-Tuning
+  • When: Specialized domain with strict formatting requirements
+  • Example: Financial institution processing complex loan agreements
+
+Approach 5 — Agentic Orchestration
+  • When: Multi-step workflows and business process automation
+  • Example: Claims processing agent using Vision + NLP + Search + Foundry
+
+Progression: Prebuilt → Foundation → RAG → Fine-Tune → Agents (most complex)
+
+
+================================================================================
+COST DRIVERS BEHIND GENERATIVE AI SOLUTIONS
+================================================================================
+
+1. Tokens & Inference
+   • Every LLM query charges per token (~4 characters = 1 token)
+   • High volume = high cost
+   • Solution: Use SLMs for repetitive, high-volume tasks
+
+2. Compute (GPUs)
+   • Large models need GPU clusters on Azure
+   • Costs scale with number of users and model complexity
+
+3. Storage & Data
+   • Training datasets, vector stores for RAG, fine-tuned model checkpoints
+   • All have ongoing storage costs
+
+4. Orchestration
+   • Connecting AI to CRM, ERP, email needs integration work
+   • Microsoft Graph reduces this cost for Copilot solutions
+
+5. Safety & Governance
+   • Content filters, bias detection, audit logs — ongoing operational cost
+   • Microsoft Foundry has these built-in (reduces custom build cost)
+
+6. Licensing (Copilot)
+   • M365 Copilot requires a per-user license
+   • Copilot Chat is included with M365
+   • Copilot Studio has its own pricing model
+
+
+================================================================================
+CHALLENGES & OPPORTUNITIES OF GENERATIVE AI
+================================================================================
+
+Challenges:
+  Hallucinations         AI generates false info → Solution: Use RAG + human review workflows
+  Bias in Outputs        Biased training data → Solution: Use Responsible AI tools in Foundry
+  Data Privacy           Data leaking risk → Solution: Microsoft Graph permissions + encryption
+  Regulatory Compliance  GDPR, HIPAA etc. → Solution: Foundry compliance controls + audit logs
+  Change Management      Resistance to AI → Solution: Position Copilot as amplifier, not replacement
+
+Opportunities:
+  Content at Scale         10x content output from same team size
+  24/7 Customer Support    Multilingual, always-on, grounded intelligent answers
+  Document Intelligence    Process thousands of invoices & contracts automatically
+  Knowledge Self-Service   Employees find answers in seconds via semantic search
+  Process Automation       Multi-step workflows: from days → minutes with agents
+
+
+================================================================================
+DAY 3 SUMMARY — 5 KEY TAKEAWAYS
+================================================================================
+
+1. Business Value of GenAI = Productivity + Decision Quality + Governance
+2. Model choice: Prebuilt → Foundation → RAG → Fine-Tune → Agents (start simple, scale when needed)
+3. Key cost drivers: Tokens, Compute (GPUs), Storage, Orchestration, Safety, Licensing
+4. Challenges: Hallucinations, Bias, Privacy, Compliance, Change Management
+5. Each challenge has a Microsoft answer: RAG, Foundry tools, Graph permissions, audit logs
+
+
+================================================================================
+HOMEWORK — MICROSOFT LEARN (ALL FREE)
+================================================================================
+
+1. MS Learn Module 1 — Drive business value with Microsoft Copilot solutions
+2. MS Learn Module 2 — Drive business value with AI using Microsoft Foundry Tools
+3. Practice Assessment — Free official practice test on the AB-731 exam page
+
+Next Session Preview:
+  → Prompt Engineering — What, Why and How
+  → Ground AI using Trusted Data
+  → What is RAG?
+  → Build Trustworthy AI
+  → Business Value of Machine Learning
+
+================================================================================
+END OF MODULE 3 NOTES
+================================================================================

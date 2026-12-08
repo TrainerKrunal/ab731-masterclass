@@ -1,0 +1,273 @@
+================================================================================
+YOUTUBE VIDEO RESOURCES
+YouTube Channel : PurpleSkill
+YouTube Channel URL : https://www.youtube.com/@PurpleSkill
+================================================================================
+
+================================================================================
+                        AB-731 AI TRANSFORMATION LEADER
+                              ONE-DAY MASTER CLASS
+                             MODULE 10 — DAY 10 (FINAL)
+================================================================================
+
+MODULE TOPIC: SCALE AI IN YOUR ORGANISATION + FULL EXAM PREPARATION
+
+
+SCALE AI — MODULE 4 BECOMING FRONTIER
+--------------------------------------
+• Frontier organisations = those that embed AI as a core part of how they operate
+• Not "using AI tools" — BECOMING AI-driven in strategy, operations, and culture
+• Microsoft's framework for scaling AI: Become Frontier
+
+The Becoming Frontier Framework:
+  1. Envision    — Define what AI-led success looks like for your organisation
+  2. Enable      — Put in the technology, data, and governance foundation
+  3. Empower     — Train people, build champions, embed AI into roles
+  4. Extend      — Expand AI from pilots to organisation-wide deployment
+  5. Evolve      — Continuously improve using AI insights and feedback loops
+
+
+================================================================================
+ORGANISE FOR AI SUCCESS
+================================================================================
+
+AI requires multidisciplinary skills — no single role does it all.
+
+Key roles in an AI-ready organisation:
+
+  Role                              Responsibility
+  ──────────────────────────────    ────────────────────────────────────────────
+  AI Executive Sponsor              Champions AI strategy at board level
+  AI Programme Manager              Manages AI project portfolio and delivery
+  AI Ethics / Governance Lead       Owns Responsible AI compliance and policy
+  Data Engineer                     Builds pipelines and prepares data for AI
+  AI Developer / ML Engineer        Builds and fine-tunes AI models
+  Change Management Lead            Drives employee adoption and culture change
+  Business Process Owner            Defines which processes AI will improve
+
+Centre of Excellence (CoE) for AI:
+  • A cross-functional team that owns AI strategy, governance, and enablement
+  • Creates reusable templates, standards, and best practices
+  • Runs pilots, measures outcomes, scales what works
+  • Manages the relationship with Microsoft and third-party AI vendors
+
+
+================================================================================
+EMPOWER PEOPLE — AI FOR EVERYONE
+================================================================================
+
+AI creates the most value when EVERYONE participates — not just developers.
+
+Three levels of AI empowerment:
+
+  Level 1 — AI Consumers
+  • Every employee — uses Copilot Chat and M365 Copilot
+  • Needs: Basic AI literacy, how to write good prompts, what AI can and cannot do
+
+  Level 2 — AI Contributors
+  • Power users, team leads, subject matter experts
+  • Needs: Copilot Studio basics, build simple agents, optimise prompts, evaluate outputs
+
+  Level 3 — AI Builders
+  • IT, data, and development teams
+  • Needs: Azure Foundry, model selection, RAG pipelines, fine-tuning, security hardening
+
+Training pathway:
+  Microsoft Learn (free) → AB-731 Certification → Specialised Foundry / Copilot Studio courses
+
+Key message for the exam: AI is not just for developers. Business users and subject matter
+experts are critical to making AI relevant and effective in their domain.
+
+
+================================================================================
+MOCK EXAM — ROUND 1 (9 QUESTIONS — ALL DOMAINS)
+================================================================================
+
+Q1. What is the PRIMARY purpose of Microsoft Foundry?
+  A) Replace Microsoft 365 Copilot
+  B) Build, evaluate, deploy, and govern AI solutions  ✅
+  C) Provide cloud storage for enterprise AI training data
+
+Q2. Which Responsible AI principle ensures AI systems explain their decisions?
+  A) Fairness     B) Accountability     C) Transparency  ✅
+
+Q3. A company needs an AI solution that runs on employee laptops without internet.
+    Which model is best?
+  A) GPT-4o    B) Phi-4-mini  ✅    C) GPT-4 Turbo
+
+Q4. What is RAG (Retrieval-Augmented Generation)?
+  A) A training technique for foundation models
+  B) A technique to generate images from text
+  C) A technique that retrieves data to ground LLM responses  ✅
+
+Q5. An employee uses Copilot in Outlook and it only shows emails they have access to.
+    What Microsoft technology enforces this?
+  A) Azure Defender    B) Microsoft Graph  ✅    C) Azure Policy
+
+Q6. A bank wants to automate loan document review. Which Foundry service fits?
+  A) Azure AI Vision    B) Azure AI Speech    C) Document Intelligence  ✅
+
+Q7. Which AI Readiness Driver covers employee training and change management?
+  A) Business Strategy    B) Organisation and Culture  ✅    C) AI Governance
+
+Q8. What is the correct order of RAG?
+  A) Generate → Retrieve → Augment
+  B) Augment → Generate → Retrieve
+  C) Retrieve → Augment → Generate  ✅
+
+Q9. Which Copilot option allows building a custom HR chatbot with no-code tools?
+  A) Microsoft 365 Copilot    B) Copilot Studio  ✅    C) Azure OpenAI directly
+
+
+================================================================================
+EXAM TRAPS — WHAT TRIPS CANDIDATES UP
+================================================================================
+
+Trap 1: Confusing Fairness with Accountability
+  Fairness = no discrimination in outputs (data bias)
+  Accountability = humans remain responsible for AI decisions
+
+Trap 2: Thinking Copilot Studio and Foundry are the same
+  Copilot Studio = no-code, for business users, builds chat agents
+  Foundry = developer platform, for complex enterprise AI, full governance
+
+Trap 3: Thinking RAG replaces the LLM
+  RAG ENHANCES the LLM — it retrieves data first, then the LLM generates using that data
+
+Trap 4: Assuming SLM always beats LLM on cost
+  SLM is cheaper per query, but needs fine-tuning investment upfront
+  Total cost depends on volume, complexity, and development cost
+
+Trap 5: Thinking Copilot Chat requires a Copilot license
+  Copilot Chat is INCLUDED with Microsoft 365 — no extra license needed
+  M365 Copilot (in Word/Excel/PPT/Outlook/Teams) requires an ADD-ON license
+
+Trap 6: Thinking AI Governance is only an IT responsibility
+  Governance is a business leadership responsibility — executives own AI risk
+
+
+================================================================================
+MASTER RECALL — THE DAY-BEFORE CHEAT SHEET
+================================================================================
+
+6 Responsible AI Principles:
+  Fairness · Reliability & Safety · Privacy & Security · Inclusiveness · Transparency · Accountability
+
+5 AI Readiness Drivers:
+  Business Strategy · Technology & Data · AI Strategy & Experience · Organisation & Culture · AI Governance
+
+RAG = 3 Steps:
+  Retrieve → Augment → Generate
+
+4-Element Prompt Formula:
+  Goal + Context + Source + Expectations
+
+LLM vs SLM:
+  LLM = complex, broad, cloud, expensive (GPT-4o)
+  SLM = specific, fast, on-device, cheap (Phi-4)
+
+Copilot Decision: Buy → Extend → Build
+
+3 Pillars of Trustworthy AI:
+  Data Quality + Security + Governance
+
+Microsoft Foundry = Discover, Build, Evaluate, Deploy, Govern AI
+
+Agentic AI = Plans AND Takes Actions (not just generates text)
+
+Microsoft Graph = intelligence layer connecting Copilot to M365 data
+
+5 AI Readiness Drivers exam pattern:
+  Employee adoption problems → Culture (Driver 4)
+  Wrong or outdated AI answers → Data (Driver 2)
+  AI used without approval or audit → Governance (Driver 5)
+  No clear ROI → Business Strategy (Driver 1)
+  No AI team or pilots → AI Experience (Driver 3)
+
+
+================================================================================
+MOCK EXAM — ROUND 2 (SCENARIO-BASED QUESTIONS)
+================================================================================
+
+How to approach scenario questions:
+  Step 1: Identify the PROBLEM described (not the technology)
+  Step 2: Match to a framework (Responsible AI, 5 Drivers, Copilot Decision)
+  Step 3: Eliminate obviously wrong answers
+  Step 4: Choose the answer that solves the BUSINESS problem, not just the technical one
+
+Scenario 1:
+"A financial services company deployed an AI chatbot. Customers complain it gives
+ different answers to similar questions and sometimes makes up information."
+  Root cause: Reliability & Safety principle violated; also data quality issue (Driver 2)
+  Solution: Ground the bot with RAG using authoritative policy documents + human review
+
+Scenario 2:
+"HR wants to use AI to screen CVs but the legal team flags potential discrimination risk."
+  Root cause: Fairness principle — historical hiring data may contain bias
+  Solution: Audit training data for demographic bias + define fairness metrics before deployment
+
+Scenario 3:
+"IT deployed AI tools 6 months ago. Usage is at 15% despite full rollout."
+  Root cause: Organisation & Culture (Driver 4) — no change management
+  Solution: Training program, internal champions, executive modelling, communicate the why
+
+
+================================================================================
+EXAM DAY — HOW TO REGISTER AND WHAT TO EXPECT
+================================================================================
+
+Registration:
+  1. Go to: learn.microsoft.com/certifications/exams/ab-731
+  2. Click "Schedule with Pearson VUE"
+  3. Create or sign in to your Microsoft Learn account
+  4. Choose: Online proctored OR Testing centre
+  5. Select date, time, and language
+  6. Pay exam fee (approx. $165 USD — check current price on exam page)
+
+What to expect:
+  • 45 minutes total
+  • Question types: Multiple choice, scenario-based, drag-and-drop
+  • No coding questions — this is a business leadership exam
+  • Passing score: 700/1000
+  • Result: Immediate provisional pass/fail — official cert within 24-48 hours
+
+Online proctored — what you need:
+  • Webcam and microphone working
+  • Clean, quiet desk — no dual monitors
+  • Government-issued photo ID
+  • No notes, no phones, no second screens
+
+After passing:
+  • Download your digital badge from Credly
+  • Add to LinkedIn — Certifications section
+  • Share on LinkedIn, Twitter/X, Facebook
+
+
+================================================================================
+DAY 10 SUMMARY — FULL SERIES RECAP
+================================================================================
+
+Days 1-2:   AI foundations — Exam overview, AI, GenAI, Agentic AI, LLM vs SLM
+Days 3:     Business value of GenAI — 3 benefits, model approaches, cost drivers, challenges
+Day 4:      Prompt Engineering, Grounding, RAG, Trustworthy AI, Machine Learning
+Day 5:      Microsoft Copilot — Buy/Extend/Build, Copilot Studio, Microsoft Graph
+Day 6:      Microsoft Foundry — Tools, capabilities, model selection, pricing
+Day 7:      AI Transformation — 3 levels, Azure pillars, phased approach, AI security
+Day 8:      5 AI Readiness Drivers — Business Strategy, Data, Experience, Culture, Governance
+Day 9:      Responsible AI — 6 principles, Governance design, Microsoft's implementation
+Day 10:     Scaling AI, Organisation for AI, Exam prep, Mock exam, Exam registration
+
+YOU ARE READY. GO PASS AB-731.
+
+
+================================================================================
+GITHUB REFERENCE
+================================================================================
+GitHub: https://github.com/TrainerKrunal
+
+================================================================================
+                     🎉 ALL THE BEST FOR YOUR AB-731 EXAM! 🎉
+                         Microsoft Certified AI Transformation Leader
+================================================================================
+END OF MODULE 10 NOTES — AB-731 MASTER CLASS COMPLETE
+================================================================================

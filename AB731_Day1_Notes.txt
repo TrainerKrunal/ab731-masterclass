@@ -1,0 +1,127 @@
+================================================================================
+YOUTUBE VIDEO RESOURCES
+YouTube Channel : PurpleSkill
+YouTube Channel URL : https://www.youtube.com/@PurpleSkill
+================================================================================
+
+| Seq. No. | Video Title                                   | URL                                               |
+|----------|-----------------------------------------------|---------------------------------------------------|
+| 1        | AB-731 Day 1 – Exam Orientation & AI Basics   | https://www.youtube.com/@PurpleSkill              |
+| 2        | AB-731 Full Playlist                          | https://www.youtube.com/@PurpleSkill              |
+
+FREE MASTER CLASSES
+-------------------
+| Seq. No. | Playlist Title            | URL                                                                       |
+|----------|--------------------------|---------------------------------------------------------------------------|
+| 1        | Agentic AI Master Class  | https://www.youtube.com/playlist?list=PLf9cTyNigowBvp2atYEu-DCkEFtosiIWT |
+| 2        | AB-731 Decoded           | https://www.youtube.com/@PurpleSkill                                      |
+
+================================================================================
+                        AB-731 AI TRANSFORMATION LEADER
+                              ONE-DAY MASTER CLASS
+                                MODULE 1 — DAY 1
+================================================================================
+
+EXAM ORIENTATION — WHAT IS AB-731?
+-----------------------------------
+
+What is the AB-731 Exam?
+• Full name: Microsoft Certified AI Transformation Leader
+• Exam code: AB-731
+• Level: Beginner — no coding required
+• Duration: 45 minutes (Pearson VUE, proctored)
+• Retake policy: 24 hours after a failed attempt
+• Language: English
+• Cost: Approx. $165 USD
+
+Who is it for?
+• Business decision-makers, project managers, executives
+• Team leads driving AI adoption in their organisation
+• Anyone wanting to prove they can align AI with business goals
+
+What it tests:
+• Business value of Generative AI solutions
+• Microsoft AI apps — Copilot, Foundry, Copilot Studio
+• AI implementation and adoption strategy
+• Responsible AI principles
+
+Exam Domains (approximate weightings):
+  1. Business value of Generative AI       ~25%
+  2. Microsoft Copilot solutions           ~25%
+  3. Azure AI Foundry tools                ~20%
+  4. Create business value with AI        ~20%
+  5. Responsible AI principles            ~10%
+
+
+================================================================================
+AI FOUNDATIONS — WHAT IS ARTIFICIAL INTELLIGENCE?
+================================================================================
+
+Definition:
+• AI = Software that performs tasks that normally require human intelligence
+  — Seeing · Understanding · Deciding · Predicting · Creating
+
+The 6 Branches of AI (all exam topics):
+  1. Computer Vision      — Understand images, video & live camera streams
+  2. Natural Language     — Read, understand & generate human language (NLP)
+  3. Speech               — Recognize and synthesize spoken language
+  4. Decision Support     — Predict outcomes from historical data
+  5. Info Extraction      — Pull structured data from unstructured documents
+  6. Generative AI ★      — Create entirely new content from a prompt
+
+Key point: GenAI sits inside the broader AI umbrella. It is NOT the same as AI.
+
+
+================================================================================
+WHAT IS GENERATIVE AI?
+================================================================================
+
+Traditional AI vs Generative AI:
+
+  Traditional AI (The Librarian)        Generative AI (The Author)
+  ----------------------------------    --------------------------------
+  Finds & classifies existing content   Creates entirely NEW content
+  Predicts, detects, sorts              Text · Images · Code · Summaries
+  Reactive — reacts to data             Generative — creates from a prompt
+  Rule-based or ML-trained              Powered by Large Language Models
+
+What powers Generative AI?
+• LLMs — Large Language Models
+• Trained on billions of web pages, books, and code
+• Understand and generate human-like text
+
+Generative AI in Microsoft Products:
+• Microsoft Copilot — GenAI built into Word, Excel, PowerPoint, Outlook, Teams
+• Grounded by Microsoft Graph — uses YOUR files, emails, and chats
+• Creates drafts, summaries, translations, code — from one natural language prompt
+
+
+================================================================================
+DAY 1 SUMMARY — 3 KEY TAKEAWAYS
+================================================================================
+
+1. AB-731 = Microsoft Certified AI Transformation Leader
+   — Beginner · 45 min · No coding · Pearson VUE
+
+2. AI is an umbrella: Vision + NLP + Speech + Info Extraction + Decision + GenAI
+   — Know all 6 branches for the exam
+
+3. Generative AI creates new content using LLMs — it powers Microsoft Copilot
+   — GenAI creates; Traditional AI predicts and classifies
+
+
+================================================================================
+HOMEWORK — MICROSOFT LEARN (ALL FREE)
+================================================================================
+
+1. MS Learn Module 1  — Drive business value with Microsoft Copilot solutions
+2. MS Learn Module 2  — Drive business value with AI using Microsoft Foundry Tools
+3. Practice Assessment — Free official practice test on the AB-731 exam page
+
+Next Session Preview:
+  → Agentic AI — what agents do and how they work
+  → LLM vs SLM — deep dive, real-world examples, decision framework
+
+================================================================================
+END OF MODULE 1 NOTES
+================================================================================

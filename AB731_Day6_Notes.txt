@@ -1,0 +1,162 @@
+================================================================================
+YOUTUBE VIDEO RESOURCES
+YouTube Channel : PurpleSkill
+YouTube Channel URL : https://www.youtube.com/@PurpleSkill
+================================================================================
+
+================================================================================
+                        AB-731 AI TRANSFORMATION LEADER
+                              ONE-DAY MASTER CLASS
+                                MODULE 6 — DAY 6
+================================================================================
+
+MODULE TOPIC: DRIVE BUSINESS VALUE WITH AI USING MICROSOFT FOUNDRY TOOLS
+
+
+WHAT IS MICROSOFT FOUNDRY?
+--------------------------
+• Microsoft Foundry = the enterprise AI development and governance platform
+• Previously known as: Azure AI Studio / Azure AI Services (consolidated)
+• Foundry = ONE platform to: Discover, Build, Evaluate, Deploy, Govern AI solutions
+
+What Foundry gives you:
+  • Access to hundreds of AI models (GPT-4o, Phi-4, Llama, Mistral, and more)
+  • Tools to build, test, and deploy AI solutions
+  • Safety and governance controls built-in
+  • The platform that powers Agentic AI at enterprise scale
+
+
+CORE AI CAPABILITIES IN MICROSOFT FOUNDRY
+-----------------------------------------
+
+  Capability              What it Does                              Business Use Case
+  ──────────────          ────────────────────────────────────      ──────────────────────────
+  Azure AI Search         Semantic and vector search                Knowledge base, support bots
+  Azure OpenAI Service    GPT-4o, GPT-4 Turbo access               Text generation, summarisation
+  Document Intelligence   Extract data from documents, forms        Invoice processing, KYC
+  Azure AI Vision         Image and video analysis                  Quality control, surveillance
+  Language Services       Sentiment, translation, NLP               Customer feedback analysis
+  Speech Services         Speech-to-text, text-to-speech           Call center transcription
+  Content Safety          Block harmful or biased outputs           Safe customer-facing AI
+  Prompt Flow             Orchestrate and test LLM workflows        Building RAG pipelines
+
+
+================================================================================
+CORE FOUNDRY SOLUTIONS
+================================================================================
+
+Solution 1 — Azure OpenAI Service
+  • Access to OpenAI's models (GPT-4o, GPT-4 Turbo) via Microsoft Azure
+  • Enterprise security: data does NOT go to OpenAI training
+  • Key for: document drafting, code generation, conversational AI
+
+Solution 2 — Phi-4 Family (Microsoft SLMs)
+  • Phi-4 (14B): Complex reasoning and math — beats much larger models on benchmarks
+  • Phi-4-mini: On-device — runs on laptops, phones, with no internet required
+  • Key for: cost-sensitive, on-device, edge, and privacy-critical deployments
+
+Solution 3 — Azure AI Search
+  • Powers RAG pipelines: Vector search + semantic ranking
+  • Indexes your documents, SharePoint, databases
+  • Key for: knowledge base search, enterprise Q&A bots
+
+Solution 4 — Agents in Foundry
+  • Build multi-step AI agents that connect to business systems
+  • Governed through Foundry's audit and compliance layer
+  • Key for: process automation at enterprise scale
+
+
+================================================================================
+COMMON BUSINESS SCENARIOS — WHICH FOUNDRY SOLUTION?
+================================================================================
+
+  Business Scenario                              Foundry Solution
+  ─────────────────────────────────────────────  ───────────────────────────────
+  Automate invoice and document extraction       Document Intelligence
+  Build a customer support chatbot               Azure OpenAI + Azure AI Search (RAG)
+  Multilingual employee helpdesk bot             Language Services + Azure OpenAI
+  Analyse customer call recordings               Speech Services + Language (sentiment)
+  On-device AI for field engineers               Phi-4-mini (no internet needed)
+  Detect unsafe content in user-submitted text   Content Safety
+  Build a multi-step insurance claims agent      Foundry Agents + Orchestration
+
+
+================================================================================
+CHOOSE THE RIGHT FOUNDRY MODEL — DECISION FRAMEWORK
+================================================================================
+
+Decision factors:
+  1. Task complexity     — Simple classification vs complex generation?
+  2. Data location       — Cloud, on-premises, or on-device?
+  3. Volume              — Low-frequency creative vs high-frequency operational?
+  4. Cost sensitivity    — Budget-fixed or consumption-based?
+  5. Privacy requirement — Can data leave the premises?
+
+Quick reference:
+
+  Need                                        Model Choice
+  ─────────────────────────────────────────   ──────────────────
+  Complex reasoning, multimodal tasks         GPT-4o (LLM)
+  High-volume, low-latency tasks              Phi-4-mini (SLM)
+  On-device, offline scenarios                Phi-4-mini
+  Open-weight, flexible deployment            Llama 3.2 (1B/3B)
+  Domain-specific fine-tuned tasks            Fine-tuned Phi-4
+
+
+================================================================================
+FOUNDRY SUBSCRIPTION MODELS — PRICING TO KNOW
+================================================================================
+
+Pay-as-you-go (Consumption):
+  • Charged per API call / per token
+  • Ideal for: pilots, low-volume, early-stage projects
+  • Risk: costs can spike with unexpected usage
+
+Provisioned Throughput (PTU):
+  • Reserved capacity, predictable cost
+  • Ideal for: high-volume, production workloads
+  • Benefit: consistent latency and guaranteed throughput
+
+Exam Tip: Business decision-makers choose PTU for production AI — it gives cost
+predictability. Pay-as-you-go for exploration and pilots.
+
+
+================================================================================
+STRATEGIC REFLECTION — PAUSE AND THINK
+================================================================================
+
+Questions to ask before choosing a Foundry solution:
+  1. What is the specific business problem I am solving?
+  2. Do I need to generate content, extract data, or automate a process?
+  3. Where does my data live and what are my privacy constraints?
+  4. What is my expected usage volume (users per day, queries per hour)?
+  5. What is my budget — fixed or consumption-based?
+
+AI Adoption Guidance: Start with prebuilt Azure AI services → Add foundation models →
+                      Add RAG when you need company-specific answers →
+                      Add Fine-tuning only for strict domain requirements
+
+
+================================================================================
+DAY 6 SUMMARY — 7 KEY TAKEAWAYS
+================================================================================
+
+1. Microsoft Foundry = unified platform to discover, build, evaluate, deploy, govern AI
+2. Core capabilities: OpenAI Service, Phi-4, AI Search, Document Intelligence, Vision, Language, Speech
+3. RAG pipelines are powered by Azure AI Search — vectors + semantic ranking
+4. Phi-4-mini runs on-device — no internet, no cloud cost — for field and edge scenarios
+5. Choose model based on: task complexity, data location, volume, cost, and privacy
+6. Pricing: Pay-as-you-go for pilots; Provisioned Throughput for production
+7. Business scenario → map to the right Foundry service (exam question pattern)
+
+
+================================================================================
+HOMEWORK — MICROSOFT LEARN (ALL FREE)
+================================================================================
+
+1. MS Learn — Drive business value with AI using Microsoft Foundry Tools
+2. Practice Assessment — Official AB-731 practice test on Microsoft Learn
+
+================================================================================
+END OF MODULE 6 NOTES
+================================================================================
